@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "app_update": {
+    "latest": "0.90.0-beta.70",
+    "url": "https://gameflixx.com.br/download",
+    "notes": "Novos jogos, correções de bugs e melhorias de desempenho."
+  },
+  "tutorials": [
+    {"id": "Ab1qXtO-tB8", "title": "Como usar o Gameflix — Tutorial Completo"},
+    {"id": "8g8IHH2tdIE", "title": "GTA Abrindo e Fechando — Como Resolver"},
+    {"id": "_e2cE4T_5eg", "title": "Tutorial GTA VI"}
+  ],
+  "bios": {
+    "url": "https://www.mediafire.com/file/7xgkbm1u7baiouz/bios.rar/file",
+    "label": "BIOS / Firmwares",
+    "desc": "PS1, PS2, PS3, Switch e mais"
+  },
+  "featured": {
+    "switch2": [
+      {"name": "Donkey Kong Bananza", "url": "gdrive:1U5tPAXrcOrmwkYemJDqoatFmUA278_5l"},
+      {"name": "Mario Kart World", "url": "gdrive:1mxUea-V_NV-KU8HhCrNDe95WQoYDn-JW"},
+      {"name": "Pokemon Pokopia", "url": "gdrive:1AexedK6ZzHW8QfMhJfq-U43YsrBfgJcY"},
+      {"name": "Pokemon Legends Z-A", "url": "https://savedly.net/api/download/y6nymazz?t=1796187688513.XzoDposcuKH--PTC2fbsCTQUR5h315dwPGJervpAMpE"},
+      {"name": "The Legend of Zelda Ocarina of Time", "url": "gdrive:1XyBYhMt1g18ry24aiYHm3uZeZBY_fjx8"},
+      {"name": "Yoshi and the Mysterious Book", "url": "https://savedly.net/api/download/wbjr2xv2?t=1796187831058.yk-nm7BglYiFJjGIagTnLqe465M6GdzoiUCIIL9cmJU"},
+      {"name": "Fire Emblem Fortune's Weave", "url": "https://savedly.net/api/download/25f4kx88?t=1796189289449.FckTUHT2mhDNxcnKajNXXlYRSDO9KzjQ6bZI7ruysZI"},
+      {"name": "Star Fox", "url": "https://savedly.net/api/download/9fc6k7nz?t=1796189337114.2F2oOMqoteTErDu2rS8yQ36ScEaH1mDMjKYLcocZJp0"},
+      {"name": "Splatoon Raiders", "url": "https://savedly.net/api/download/49eh56yp?t=1796189392403.Iz-YsiQbgxHZPMlHrBX6rvShwGZt9delTEwdZ8Z6dXE"},
+      {"name": "Hyrule Warriors Age of Imprisonment", "url": "https://savedly.net/api/download/s8quas3n?t=1796189427398.gcpt5UUjyQQlmeReCVTstgc9FdOP73l4eTBa6GYcPVc"},
+      {"name": "Kirby and the Forgotten Land", "url": "https://savedly.net/api/download/7fsakkrz?t=1796189487613.0Z1V6Nhnh81TfTfNRnU0zh-RFA1haC-aaFmLXrzPN3Y"},
+      {"name": "Mario Tennis Fever", "url": "https://savedly.net/api/download/uvrr4exj?t=1796189548681.maB6th4abZctTJFgHG30GeEU8XvFIp6YVcSotmoX4R8"},
+      {"name": "Orbitals", "url": "https://savedly.net/api/download/m4cwdahs?t=1796189585130.aefVJJzehuzgu6KzBtbruiiw_u72eizsRszoSYamYBE"},
+      {"name": "Kirby Air Riders", "url": "https://savedly.net/api/download/72huwmyw?t=1796189653905.cm-d6diHwxwukL3_G6OG2RmCUmio50y0NUP8kw9KPcM"},
+      {"name": "Super Mario Odyssey", "url": ""}
+    ],
+    "ps4": [
+      {"name": "God of War III Remastered", "url": "https://savedly.net/api/download/pv9dcdsd?t=1796188106770.c7eoLNWhJtyWooC077CbT7OjMMhUMH504ymSkZbyN5M"},
+      {"name": "Shadow of The Colossus", "url": "https://savedly.net/api/download/ypcrykj9?t=1796188245246.EQhvVktUq4RD-5LFrv3NKUKCnqfIYWsvxjNUV3DoLKE"},
+      {"name": "inFAMOUS The Second Son", "url": "https://savedly.net/api/download/gyph74rn?t=1796188318708.6qVgisGPFfBE1TgNgLjOADQbM8uKgdGsDAq-69_1-AI"},
+      {"name": "Bloodborne", "url": "gdrive:1waaR8mnf79MK380hlgMZ2bWKzdDpQ3tz"},
+      {"name": "Crash Team Racing Nitro Fueled", "url": "gdrive:1bXBWEVvkPyuqxb9fMHNVsTGv2iStbhJn"},
+      {"name": "The Last Guardian", "url": "https://store1.filemirage.com/f/166e58ed-a876-4058-a8ca-7744bc46d98e"},
+      {"name": "MediEvil Remake", "url": "https://savedly.net/api/download/frraf2pn?t=1796188684434._xpuemKuYkD7bfmvKkbrrnZW0tEqc3NfGTSDOYHPASU"},
+      {"name": "Gran Turismo Sport", "url": "https://store1.filemirage.com/f/daf0d14c-9af5-4ae5-a22b-9e55bab0823a"},
+      {"name": "Ratchet and Clank", "url": "https://savedly.net/api/download/8rdq7f7r?t=1796188835985.0kHu9M6G95c-ITDCPwAzIwzSF4sa4nlcx6F7Jvn6J_g"},
+      {"name": "Uncharted The Nathan Drake Collection", "url": "https://savedly.net/api/download/uma3e3rc?t=1796188938542.rxFlP1iJIEWuipzB0CDLZUtSwCMtfBtOm9W_deIMLnc"}
+    ],
+    "ps5": [
+      {"name": "ASTRO BOT", "url": "https://savedly.net/api/download/4xxyp4at?t=1796189079676.naBnefeHVC6X3SQ9N2qb9nJmJqFE8ugerJaSkJWoL3Q"},
+      {"name": "Astros Playroom", "url": "gdrive:1koi1gIXFmgscuvC9upI0t-fsMADx7zzX"},
+      {"name": "God of War Sons of Sparta", "url": "https://store1.filemirage.com/f/bb56fc80-820c-4088-b424-78b26c92a28a"}
+    ]
+  },
+  "downloads": {
+    "grand-theft-auto-vi": {
+      "magnet": "magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&tr=udp://open.tracker.cl:1337/announce",
+      "fdm": "https://www.freedownloadmanager.org/pt/download.htm#windows",
+      "name": "GTA VI",
+      "folder": "GTA 6",
+      "exe": [
+        {"label": "Servidor 1 (MediaFire)", "url": "https://www.mediafire.com/file/134lxbts5gcck5m/game_scarlett_master.exe/file"},
+        {"label": "Servidor 2 (Google Drive)", "url": "gdrive:18i7nwITfDSQmYNcrpkoxOqNRKo1t0Dru"}
+      ]
+    }
+  }
+}
